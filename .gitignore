@@ -1,0 +1,22 @@
+### Сборка Android ###
+build/
+app/build/
+*.idsig
+*.apk.idsig
+
+### Инструментарий сборки (Android SDK/build-tools, ~420 МБ) ###
+# Скачивается отдельно: build-tools 35 → tools/bt/android-15,
+# platform-35 → tools/platform/android-35 (см. build_apk.ps1).
+tools/bt/
+tools/platform/
+tools/dl/
+tools/glslang/
+tools/glslang.zip
+
+### Локальное ###
+.idea/
+*.iml
+local.properties
+hs_err_pid*.log
+*.rar
+*~
