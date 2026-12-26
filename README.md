@@ -2,6 +2,9 @@
 
 Порт воксельной игры **Maintir 0.5 alpha** на Android с сенсорным управлением.
 
+Исходники: <https://github.com/sanya228sigma-lab/Maintir-Mobile>
+(ПК-версия — <https://github.com/sanya228sigma-lab/Maintir>).
+
 Игра есть в двух вариантах, и оба обновлены до версии 0.7 alpha:
 
 | Папка | Что внутри |
@@ -112,6 +115,13 @@ powershell -ExecutionPolicy Bypass -File .\build_apk.ps1
 * `tools/bt/android-15` — build-tools 35 (`aapt2`, `d8`, `zipalign`, `apksigner`);
 * `tools/platform/android-35/android.jar` — android.jar;
 * `libs/joml-1.10.7.jar` — математика (JOML).
+
+> **В git не входит** (добавлено в `.gitignore`, ~420 МБ): `tools/bt/`,
+> `tools/platform/`, `tools/dl/`, `tools/glslang/`. Свежий клон не соберётся,
+> пока эти папки не положить на место — они скачиваются с
+> <https://dl.google.com/android/repository/> (build-tools_r35.zip,
+> platform-35_r*.zip) и распаковываются в `tools/bt/android-15` и
+> `tools/platform/android-35`.
 
 JDK 21 берётся из `%USERPROFILE%\.jdks\temurin-21`.
 
